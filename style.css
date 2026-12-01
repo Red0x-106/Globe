@@ -141,13 +141,6 @@ main {
     margin: auto;
 }
 
-footer {
-    text-align: center;
-    padding: 25px;
-    background: #0d625b;
-    color: #c7ddda;
-    border-top: 1px solid #3b968f;
-}
 
 @media (max-width: 900px) {
     .country-grid {
