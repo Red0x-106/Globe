@@ -6,16 +6,16 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #0b1220;
-    color: #e8eef7;
+    background: #10736b;
+    color: #f1f3f8;
     line-height: 1.6;
 }
 
 header {
     text-align: center;
     padding: 50px 20px;
-    background: #101c2e;
-    border-bottom: 2px solid #1f8f6a;
+    background: #0d625b;
+    border-bottom: 1px solid #3b968f;
 }
 
 header h1 {
@@ -24,7 +24,7 @@ header h1 {
 }
 
 header p {
-    color: #b8c5d6;
+    color: #dcebea;
     font-size: 17px;
 }
 
@@ -49,7 +49,7 @@ main {
 .intro p {
     max-width: 700px;
     margin: auto;
-    color: #b8c5d6;
+    color: #dcebea;
 }
 
 .countries {
@@ -68,16 +68,15 @@ main {
 }
 
 .country {
-    background: #121d2d;
-    border: 1px solid #26374c;
-    border-radius: 12px;
+    background: #0d625b;
+    border: 1px solid #3b968f;
+    border-radius: 10px;
     padding: 18px;
-    transition: transform 0.2s, border-color 0.2s;
+    transition: transform 0.15s ease;
 }
 
 .country:hover {
-    transform: translateY(-4px);
-    border-color: #1f8f6a;
+    transform: translateY(-2px);
 }
 
 .country img:first-child {
@@ -87,7 +86,7 @@ main {
     display: block;
     margin: 0 auto 12px;
     border-radius: 4px;
-    border: 1px solid #3a4a5d;
+    border: 1px solid #72b5af;
 }
 
 .country img:nth-child(2) {
@@ -95,18 +94,18 @@ main {
     height: 180px;
     object-fit: cover;
     display: block;
-    border-radius: 8px;
+    border-radius: 7px;
     margin-bottom: 15px;
 }
 
 .country h3 {
     font-size: 23px;
     margin-bottom: 12px;
-    color: #7ee2b8;
+    color: #ffffff;
 }
 
 .country p {
-    color: #c3cedc;
+    color: #dcebea;
     margin-bottom: 6px;
     font-size: 15px;
 }
@@ -118,8 +117,8 @@ main {
 .country .fact {
     margin-top: 14px;
     padding-top: 12px;
-    border-top: 1px solid #2a3a4d;
-    color: #9fb0c3;
+    border-top: 1px solid #3b968f;
+    color: #c7ddda;
     font-size: 14px;
 }
 
@@ -127,17 +126,17 @@ main {
     text-align: center;
     padding: 45px 20px;
     margin: 20px 0 50px;
-    background: #101c2e;
-    border: 1px solid #26374c;
-    border-radius: 12px;
+    background: #0d625b;
+    border: 1px solid #3b968f;
+    border-radius: 10px;
 }
 
 .coming-soon h2 {
-    color: #7ee2b8;
+    color: #ffffff;
 }
 
 .coming-soon p {
-    color: #b8c5d6;
+    color: #dcebea;
     max-width: 650px;
     margin: auto;
 }
@@ -145,9 +144,9 @@ main {
 footer {
     text-align: center;
     padding: 25px;
-    background: #101c2e;
-    color: #8999ab;
-    border-top: 1px solid #26374c;
+    background: #0d625b;
+    color: #c7ddda;
+    border-top: 1px solid #3b968f;
 }
 
 @media (max-width: 900px) {
