@@ -3,6 +3,9 @@
 globe is a information based site where u get the information about some countries as this is the 
 first version.
 
+<img width="1919" height="910" alt="image" src="https://github.com/user-attachments/assets/fbc25d32-9caf-474f-8817-458ec0681642" />
+
+
 
 ## what is has?
 
@@ -15,6 +18,9 @@ It tells you the following thins :-
 - currency
 - continent
 - a small fact
+
+  <img width="1575" height="706" alt="image" src="https://github.com/user-attachments/assets/11ca62c4-a76e-48bb-8ef3-e596be7b3fc4" />
+
 
 
 ## why i made this?
