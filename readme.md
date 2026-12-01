@@ -3,6 +3,8 @@
 globe is a information based site where u get the information about some countries as this is the 
 first version.
 
+site is live at:  https://red0x-106.github.io/Globe/
+
 <img width="1919" height="910" alt="image" src="https://github.com/user-attachments/assets/fbc25d32-9caf-474f-8817-458ec0681642" />
 
 
